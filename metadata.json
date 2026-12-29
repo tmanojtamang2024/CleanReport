@@ -1,0 +1,6 @@
+{
+  "name": "CleanReport",
+  "description": "Create, manage, and export professional A4 cleaning completion reports for commercial cleaning teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
